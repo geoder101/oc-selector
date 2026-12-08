@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 project = "OpenCode Selector"
+copyright = "2026, oc-selector contributors"  # noqa: A001 - Sphinx configuration name.
 html_title = "OpenCode Selector"
 needs_sphinx = "9.0.0"
 extensions = ["autoapi.extension"]
